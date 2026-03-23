@@ -73,3 +73,38 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# --- Unity base is from GitHub's Unity.gitignore ---
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / local workspace
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+
+# Addressables / build artifacts if generated locally
+ServerData/
+StreamingAssets/aa/
+
+# Packaged exports / archives
+*.apk
+*.aab
+*.ipa
+*.zip
+*.tar
+*.gz
+
+# Local env / secrets
+.env
+.env.*
+*.local
+
+# Crash / profiling dumps
+sysinfo.txt
